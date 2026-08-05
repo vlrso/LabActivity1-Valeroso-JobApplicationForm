@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application - Personal Information</title>
+</head>
+<body>
+    <h1>Personal Information</h1>
+    <hr>
+    <form action="position.html" method="get">
+        <fieldset>
+            <legend>Personal Details</legend>
+                    <div>
+                    <label for="surname">Surname</label>
+                    <input type="text" required ="surname" id="surname">
+                    <label for="firstname">First Name</label>
+                    <input type="text" required name="firstname" id="firstname">
+                    <label for="middlename">Middle Name</label>
+                    <input type="text" required name="middlename" id="middlename">
+                    <label for="suffixes">Suffix</label>
+                    <select required name="suffixes" id="suffixes">
+                        <option value="Jr.">Jr.</option>
+                        <option value="Sr.">Sr.</option>
+                        <option value="III">III</option>
+                        <option value="">None</option>
+                    </select>
+                    </div>
+                    <div>
+                        <label for="address">Address</label>
+                        <input type="text" required name="address" id="address">
+                    </div>
+                    <div>
+                        <label for="birthday">Date of Birth</label>
+                        <input type="date" required name="birthday" id="birthday">
+                    </div>
+                    <div>
+                        <label for="sex">Sex:</label>
+                        <input type="radio" required name="sex" id="sex" value="female">
+                        <label for="sex">Female</label>
+                        <input type="radio" required name="sex" id="sex" value="male">
+                        <label for="sex">Male</label>
+                    </div>
+                    <div>
+                        <label for="civilstatus">Civil Status</label>
+                        <select required name="civilstatus" id="civilstatus">
+                            <option value="single">Single</option>
+                            <option value="married">Married</option>
+                            <option value="widowed">Widowed</option>
+                            <option value="divorced">Divorced</option>
+                        </select>
+                    </div>
+        </fieldset>
+        <fieldset>
+            <legend>Contact Information</legend>
+            <div>
+                <label for="email">Email Address</label>
+                <input type="email" required name="email" id="email">
+            </div>
+            <div>
+                <label for="phone">Phone Number</label>
+                <input type="tel" required name="phone" id="phone">
+            </div>
+        </fieldset>
+        <button type="submit">Next</button>
+    </form>
+</body>
+</html>

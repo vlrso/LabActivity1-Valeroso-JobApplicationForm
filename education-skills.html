@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application - Education & Skills Information</title>
+</head>
+<body>
+    <h1>Education & Skills Information</h1>
+    <hr>
+    <form action="position.html" method="get">
+        <fieldset>
+            <legend>Education History</legend>
+            <div>
+                <label for="institution">Institution Name & Location</label>
+                <input type="text" name="institution" id="institution" required>
+            </div>
+            <div>
+                <label for="qualification">Degree / Qualification Earned</label>
+                <input type="text" name="qualification" id="qualification" required>
+            </div>
+            <div>
+                <label for="major">Field of Study / Major</label>
+                <input type="text" name="major" id="major" required>
+            </div>
+            <div>
+                <label for="graduation-year">Graduation Year & Minor / GPA (Optional)</label>
+                <input type="text" name="graduation-year" id="graduation-year">
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Skills & Competencies</legend>
+            <div>
+                <label for="technical-skills">Hard / Technical Skills</label>
+                <textarea name="technical-skills" id="technical-skills" rows="3" required></textarea>
+            </div>
+            <div>
+                <label for="soft-skills">Soft Skills / Work Style Keywords</label>
+                <textarea name="soft-skills" id="soft-skills" rows="3" required></textarea>
+            </div>
+        </fieldset>
+        <button type="submit">Submit Application</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application - Position Information</title>
+</head>
+<body>
+    <h1>Position Information</h1>
+    <hr>
+    <form action="experience.html" method="get">
+        <fieldset>
+            <legend>Position Details</legend>
+            <div>
+                <label for="target-title">Target Job Title / Function</label>
+                <input type="text" id="target-title" name="target-title" required>
+            </div>
+            <div>
+                <label for="seniority">Seniority / Experience Level</label>
+                <input type="text" id="seniority" name="seniority" required>
+            </div>
+            <div>
+                <label for="specialization">Primary Specialization</label>
+                <input type="text" id="specialization" name="specialization" required>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Work Preferences</legend>
+            <div>
+                <label for="work-arrangement">Work Arrangement</label>
+                <select id="work-arrangement" name="work-arrangement" required>
+                    <option value="remote">Remote</option>
+                    <option value="on-site">On-Site</option>
+                    <option value="hybrid">Hybrid</option>
+                </select>
+            </div>
+            <div>
+                <label for="employment-type">Employment Type</label>
+                <select id="employment-type" name="employment-type" required>
+                    <option value="full-time">Full-time</option>
+                    <option value="part-time">Part-time</option>
+                    <option value="internship">Internship</option>
+                </select>
+            </div>
+                <label for="desired-salary">Desired Base Salary & Currency</label>
+                <input type="number" id="desired-salary" name="desired-salary" required>
+            </div>
+        </fieldset>
+        <button type="submit">Next</button>
+    </form>
+</body>
+</html>
